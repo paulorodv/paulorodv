@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+
+
 <!--
 **paulorodv/paulorodv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
