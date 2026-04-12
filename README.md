@@ -1,20 +1,27 @@
-## Hi there 👋
-
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-
-
-<!--
-**paulorodv/paulorodv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<center>
+  <tr>
+    <sub></sub></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/python-FFFFFF?style=flat&logoColor=black" />
+      <img src="https://img.shields.io/badge/sql-FFFFFF?style=flat&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    </sub></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/spark-D9D9D9?style=flat" />
+      <img src="https://img.shields.io/badge/airflow-D9D9D9?style=flat" />
+      <img src="https://img.shields.io/badge/dbt-D9D9D9?style=flat" />
+      <img src="https://img.shields.io/badge/databricks-D9D9D9?style=flat" />
+      <img src="https://img.shields.io/badge/git-D9D9D9?style=flat" />
+    </td>
+  </tr>
+  <tr>
+    </sub></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/aws-A6A6A6?style=flat" />
+      <img src="https://img.shields.io/badge/docker-A6A6A6?style=flat" />
+      <img src="https://img.shields.io/badge/kubernetes-A6A6A6?style=flat" />
+    </td>
+  </tr>
+</center>
